@@ -22,8 +22,9 @@ a{color:var(--cy);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 nav{position:sticky;top:0;z-index:20;background:rgba(9,15,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
-nav .brand{font:600 15px var(--mono);color:var(--tx);display:flex;align-items:center;gap:10px}
-nav .brand img{height:26px;width:auto}
+nav .brand{font:600 clamp(17px,4.6vw,21px)/1 var(--mono);letter-spacing:-.02em;display:flex;align-items:baseline;white-space:nowrap}
+nav .brand:hover{text-decoration:none}
+.brand .l1{color:var(--tx)}.brand .l2{color:var(--amber);margin:0 1px}.brand .l3{color:var(--cy)}.brand .l4{color:var(--amber);margin-left:1px}
 nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto;font:500 13px var(--mono)}
 nav ul a{color:var(--mut);white-space:nowrap}nav ul a:hover{color:var(--amber);text-decoration:none}
 section{padding:72px 0;border-bottom:1px solid var(--line)}
@@ -135,7 +136,7 @@ section{padding:54px 0}
 <body>
 
 <nav><div class="wrap">
-<a class="brand" href="#top"><img src="logo.png" alt="" onerror="this.remove()">ketan@blueteam</a>
+<a class="brand" href="#top" aria-label="ketan@blueteam, back to top"><span class="l1">ketan</span><span class="l2">@</span><span class="l3">blueteam</span><span class="l4">_</span></a>
 <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlist"><span></span><span></span><span></span></button>
 <ul id="navlist">
 <li><a href="#who">Who is Ketan</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
