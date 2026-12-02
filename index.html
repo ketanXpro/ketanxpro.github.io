@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ketan Kumbhar</title>
+<title>Ketan Kumbhar | SOC Analyst</title>
 <meta name="description" content="Ketan Kumbhar: Blue Team and SOC Analyst focused on threat detection, threat hunting, incident investigation and digital forensics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,12 +104,29 @@ dd{margin:0}
 .contact a.mail{font:500 clamp(18px,3.4vw,28px) var(--mono);word-break:break-all}
 footer{padding:28px 0 40px;color:var(--mut);font:400 13px var(--mono)}
 
+.menu{display:none;width:44px;height:44px;flex:none;background:none;border:1px solid var(--line);border-radius:3px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu span{display:block;width:20px;height:2px;background:var(--tx);transition:transform .2s,opacity .2s}
+.menu[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+body{overflow-x:clip}
+.col,dd{min-width:0}
+dd{overflow-wrap:anywhere}
+@media (max-width:900px){
+.menu{display:flex}
+nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:4px 22px 12px;overflow:visible;font-size:15px}
+nav ul.open{display:flex}
+nav ul a{display:block;padding:13px 0;border-top:1px solid var(--line)}
+nav ul li:first-child a{border-top:0}
+}
 @media (max-width:820px){
-.cols{grid-template-columns:1fr}.col+.col{border-left:0;border-top:1px solid var(--line)}
+.cols{grid-template-columns:minmax(0,1fr)}.col+.col{border-left:0;border-top:1px solid var(--line)}
 .evid{grid-template-columns:repeat(2,1fr)}.evid div{border-bottom:1px solid var(--line)}
 .role,.two{grid-template-columns:1fr;gap:10px}
 .grid2{grid-template-columns:1fr}
-dl{grid-template-columns:104px 1fr}
+dl{grid-template-columns:96px minmax(0,1fr);gap:10px 12px}
+.hex{font-size:11px;padding:10px 12px}
+.wrap{padding:0 18px}
 section{padding:54px 0}
 }
 @media (prefers-reduced-motion:reduce){.cursor{animation:none}html{scroll-behavior:auto}}
@@ -118,8 +135,9 @@ section{padding:54px 0}
 <body>
 
 <nav><div class="wrap">
-<a class="brand" href="#top">ketan@blueteam</a>
-<ul>
+<a class="brand" href="#top"><img src="logo.png" alt="" onerror="this.remove()">ketan@blueteam</a>
+<button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlist"><span></span><span></span><span></span></button>
+<ul id="navlist">
 <li><a href="#who">Who is Ketan</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
 <li><a href="#experience">Experience</a></li><li><a href="#certs">Certifications</a></li><li><a href="#labs">Labs</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
 </ul>
@@ -173,14 +191,14 @@ section{padding:54px 0}
 <li><time>Jun 2026</time>Completes IBM zSystems Cybersecurity Insights</li>
 <li><time>Aug to Oct 2026</time>SOC Analyst L1 Intern at Cybugs Solutions, Pune</li>
 <li><time>30 Oct 2026</time>Completes the TryHackMe SOC Level 1 path (65 h 29 min)</li>
-<li class="now"><time>9 Nov 2026</time>200+ TryHackMe rooms completed. Investigation continues.</li>
+<li class="now"><time>9 Nov 2026</time>158 TryHackMe rooms completed. Investigation continues.</li>
 </ol>
 </div>
 </div>
 
 <div class="evid" role="list">
-<div role="listitem"><strong>200+</strong><span>TryHackMe rooms</span></div>
-<div role="listitem"><strong>10+</strong><span>CyberDefenders labs</span></div>
+<div role="listitem"><strong>158</strong><span>TryHackMe rooms</span></div>
+<div role="listitem"><strong>5</strong><span>CyberDefenders labs</span></div>
 <div role="listitem"><strong>10+</strong><span>LetsDefend labs</span></div>
 <div role="listitem"><strong>3 mo</strong><span>SOC L1 internship</span></div>
 <div role="listitem"><strong>Top 1%</strong><span>TryHackMe, global</span></div>
@@ -286,7 +304,7 @@ section{padding:54px 0}
 <h2>Hands-on labs</h2>
 <p class="sub">Practical lab work, listed separately from certifications.</p>
 <div class="skills">
-<div class="sk"><h3>TryHackMe: 200+ rooms and labs</h3><p style="margin:0;color:var(--mut);font-size:14.5px">As of 9 Nov 2026. SOC fundamentals, monitoring, SIEM, detection, hunting, investigation. Top 1% globally.</p></div>
+<div class="sk"><h3>TryHackMe: 158 rooms and labs</h3><p style="margin:0;color:var(--mut);font-size:14.5px">As of 9 Nov 2026. SOC fundamentals, monitoring, SIEM, detection, hunting, investigation. Top 1% globally.</p></div>
 <div class="sk"><h3>CyberDefenders: 5 labs</h3><p style="margin:0;color:var(--mut);font-size:14.5px">Reveal (endpoint forensics), DanaBot, XLMRat, Lockdown (network forensics), FakeGPT (malware analysis). Used Wireshark, Volatility 3, IOC extraction and MITRE ATT&amp;CK mapping.</p></div>
 <div class="sk"><h3>LetsDefend: 10+ labs</h3><p style="margin:0;color:var(--mut);font-size:14.5px">SOC alert investigation and defensive security exercises.</p></div>
 </div>
@@ -319,6 +337,14 @@ var el=document.getElementById("typed"),txt="whoami --forensic",i=0;
 if(!el)return;
 if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=txt;return;}
 (function t(){el.textContent=txt.slice(0,i++);if(i<=txt.length)setTimeout(t,70);})();
+})();
+(function(){
+var b=document.getElementById("menu"),l=document.getElementById("navlist");if(!b||!l)return;
+function set(o){l.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Close menu":"Open menu");}
+b.addEventListener("click",function(){set(!l.classList.contains("open"));});
+l.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});
+window.addEventListener("resize",function(){if(window.innerWidth>900)set(false);});
 })();
 </script>
 </body>
